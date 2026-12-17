@@ -45,7 +45,7 @@ Teheran, Iran · November 2025 – heute · parallel zu Amvaj Negar
 - Über 90 % Rekonstruktionsgenauigkeit in der hochdetaillierten Gebäudepipeline (Python, NumPy, Open3D, PDAL sowie GIS in QGIS / ArcGIS).
 - Verbindung zwischen GIS-Betrieb und Simulationsteams durch prüfbare, simulationsfertige Geometrie.
 
-### Senior Software Engineer — Amvaj Negar Sepahan Co.
+### Senior Software Engineer — Knowledge based company (Amvaj Negar Sepahan Co.)
 
 Isfahan, Iran · April 2024 – heute
 
@@ -53,14 +53,14 @@ Isfahan, Iran · April 2024 – heute
 - QCardio als Validierungsumgebung für EKG-Bibliotheken: MIT-BIH Arrhythmia als strukturierter Testsatz, Prüfung gegen ärztlich annotierte Referenzdaten.
 - Verantwortung für die Korrektheit der Signalverarbeitung: Filterung, Merkmalsextraktion, Klassifikation und Regressionstests, auf die Klinik und Entwicklung sich gemeinsam stützen können.
 
-### Software Engineer — Data Image Rayan Co.
+### Software Engineer — Knowledge based company ISTT
 
 Isfahan, Iran · Juni 2024 – März 2025 · parallel zu Amvaj Negar
 
 - ANPR-Überwachung für die Parkzufahrt: Live-Kameras, Fahrzeugerkennung, Kennzeichenausschnitt, OCR-Prüfung und Schrankensteuerung.
 - Weniger manuelle Eingriffe an der Schranke durch eine Echtzeit-Bildstrecke vom Einzelbild bis zur Zugangsentscheidung.
 
-### Junior Software Engineer — Tivan Sanat (Dade Pardazan Tivan Sanat)
+### Junior Software Engineer — Knowledge based company ISTT
 
 Isfahan, Iran · April 2021 – Dezember 2022
 
