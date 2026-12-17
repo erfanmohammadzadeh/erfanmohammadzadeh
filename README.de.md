@@ -67,12 +67,6 @@ Isfahan, Iran · April 2021 – Dezember 2022
 - Plattformübergreifendes Kamerakalibrierungs-Werkzeug in C++/Qt und OpenCV: Erkennung von Schachbrett und Kalibrierziel, Keypoints, Intrinsik und Extrinsik, radiale und tangentiale Verzeichnung, Brennweite, Hauptpunkt, Sichtfeld und Korrekturmatrizen.
 - Export der Kalibrierergebnisse (SQLite, XML, PDF) für die optische Qualitätssicherung in der Produktion.
 
-## Ausgewählte Projekte
-
-**ASP.NET Core Web API (CRUD)** — Lernen fortgeschrittener C#- und .NET-Architektur  
-REST-Endpunkte für Anlegen, Lesen, Aktualisieren und Löschen gegen eine SQL-Datenbank: Request-Verarbeitung, Datenzugriff und Dienststruktur.  
-`C#` `ASP.NET Core` `Web API` `SQL`
-
 **QCity4CFD** — Data Horizon · Januar 2025  
 LoD-2.2-Rekonstruktion aus LiDAR und Gebäudegrundrissen, mit Netzregularisierung und CFD-orientierten Stadtmodellen.  
 `Python` `Open3D` `PDAL` `CGAL` `QGIS` `ArcGIS` `City4CFD`
