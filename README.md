@@ -36,7 +36,7 @@ Desktop tools for these pipelines are in C++ / Qt. In parallel I am learning adv
 
 ## Experience
 
-### Geospatial Data Engineer — Image Horizon (Data Horizon)
+### Geospatial Data Engineer — CoCreative.it
 
 Tehran, Iran · November 2025 – Present · concurrent with Amvaj Negar
 
@@ -45,7 +45,7 @@ Tehran, Iran · November 2025 – Present · concurrent with Amvaj Negar
 - Reported above 90% reconstruction accuracy on the high-detail building pipeline (Python, NumPy, Open3D, PDAL, and GIS in QGIS / ArcGIS).
 - Bridged GIS operators and simulation teams by producing inspectable, simulation-ready geometry.
 
-### Senior Software Engineer — Amvaj Negar Sepahan Co.
+### Senior Software Engineer —  Knowlege base company ISTT (Amvaj Negar Sepahan Co.)
 
 Isfahan, Iran · April 2024 – Present
 
@@ -53,14 +53,14 @@ Isfahan, Iran · April 2024 – Present
 - Built QCardio, a validation harness for ECG libraries: converted MIT-BIH Arrhythmia into a structured test set so algorithms are checked against physician-annotated ground truth.
 - Own signal-processing correctness: filtering, feature extraction, classification, and regression tests that clinicians and engineers can both trust.
 
-### Software Engineer — Data Image Rayan Co.
+### Software Engineer — Knowledge based company ISTT 
 
 Isfahan, Iran · June 2024 – March 2025 · concurrent with Amvaj Negar
 
 - Delivered ANPR monitoring for parking access: live cameras, vehicle detection, plate crop, OCR validation, and barrier control.
 - Reduced manual gate intervention by closing the loop from video frame to access decision with a real-time image pipeline.
 
-### Junior Software Engineer — Tivan Sanat (Dade Pardazan Tivan Sanat)
+### Junior Software Engineer — Knowledge based company ISTT 
 
 Isfahan, Iran · April 2021 – December 2022
 
